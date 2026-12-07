@@ -1,0 +1,7 @@
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/ExpenseTracker
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/appsettings.Development.json
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/appsettings.json
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/ExpenseTracker.dll
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/ExpenseTracker.deps.json
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/ExpenseTracker.runtimeconfig.json
+/Users/sobirjon/Documents/Work/number1/ExpenseTracker/publish/ExpenseTracker.pdb
